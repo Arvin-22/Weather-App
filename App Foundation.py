@@ -42,6 +42,7 @@ for full_time in raw_times:
 
 
 
+
 # GUI Setup
 app = ctk.CTk()
 app.title('Weather Forecast')
